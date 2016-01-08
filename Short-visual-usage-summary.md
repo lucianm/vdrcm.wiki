@@ -2,7 +2,7 @@
 
 ### Main Menu:
 ![](https://cloud.githubusercontent.com/assets/602101/10061582/6c7f544e-625a-11e5-8964-2a669ffe4527.png)
-
+Just navigate the menus with the Up/Down keys, and the buttons with the Tab key.
 ***
 
 ### Progress while analyzing which plugin configs are already activated:
