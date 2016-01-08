@@ -1,7 +1,5 @@
 ## Screenshots
 
-Images should speak for themselves, will update the README.md and this page later :)
-
 ### Main Menu:
 ![](https://cloud.githubusercontent.com/assets/602101/10061582/6c7f544e-625a-11e5-8964-2a669ffe4527.png)
 
